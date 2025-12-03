@@ -28,7 +28,9 @@ Point::~Point()
 
 Point& Point::operator=(const Point& other)
 {
-	delete _coord;
+	if (this == &other)
+		return *this;
+	delete[] _coord; // added []
 	_coord = new int[2];
 	memcpy(_coord, other._coord, sizeof(int)*2);// sizeof(int)
 	return *this;
