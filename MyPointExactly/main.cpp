@@ -8,8 +8,8 @@ int main()
 	Point p2;
 	p2 = p1;
 
-	std::cout << "p1=" <<p1<< std::endl;
-	std::cout << "p2=" <<p2<< std::endl;
+	std::cout << "p1=" <<p1<< std::endl;// added the actual point !!!!  << p1<<
+	std::cout << "p2=" <<p2<< std::endl;// same here 
 
 	return 0;
 }
