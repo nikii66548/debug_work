@@ -14,9 +14,9 @@ Point::Point(int x, int y)
 	_coord[1] = y;
 }
 
-Point::Point(const Point& other)
+Point::Point(const Point& other)// change the whole func 
 {
-	_coord = new int[2];
+	_coord = new int[2];        
 	_coord[0] = other._coord[0];
 	_coord[1] = other._coord[1];
 }
