@@ -16,20 +16,21 @@ Point::Point(int x, int y)
 
 Point::Point(const Point& other)
 {
-	delete _coord;
-	_coord = other._coord;
+	_coord = new int[2];
+	_coord[0] = other._coord[0];
+	_coord[1] = other._coord[1];
 }
 
 Point::~Point()
 {
-	delete _coord;
+	delete[] _coord;// added []
 }
 
 Point& Point::operator=(const Point& other)
 {
-	_coord[0] = other._coord[0];
-	_coord[1] = other._coord[1];
-
+	delete _coord;
+	_coord = new int[2];
+	memcpy(_coord, other._coord, sizeof(int)*2);// sizeof(int)
 	return *this;
 }
 
